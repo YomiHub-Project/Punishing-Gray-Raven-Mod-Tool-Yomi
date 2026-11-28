@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "pgr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": {
     "vi": "Punishing: Gray Raven",
     "en": "Punishing: Gray Raven"
@@ -21,8 +21,7 @@
   },
   "xxmiLibs": false,
   "exe": [
-    "PGR.exe",
-    "PunishingGrayRaven.exe"
+    "PGR.exe"
   ],
   "exeAny": true,
   "process": "PGR.exe",
@@ -41,5 +40,6 @@
     "curseforge": 0
   },
   "steamAppIds": [],
-  "epicAppNames": []
+  "epicAppNames": [],
+  "source": "exe/folder data: TwintailTeam/game-manifests (GPL-3.0)"
 }
